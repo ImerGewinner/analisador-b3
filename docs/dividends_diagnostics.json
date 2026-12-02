@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T18:07:37.936849+00:00",
+  "generatedAt": "2026-12-02T23:25:37.736582+00:00",
   "summary": {
     "imports": 311,
     "ok": 310,
     "pending": 0,
     "errors": 1,
-    "events": 5585,
-    "eligible_events": 5480
+    "events": 5583,
+    "eligible_events": 5478
   },
   "failures": [
     {
       "root": "MDNE",
       "status": "ERRO",
       "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
-      "imported_at": "2026-12-01T18:06:09.195223+00:00",
+      "imported_at": "2026-12-02T23:23:33.032579+00:00",
       "source_url": "https://sistemaswebb3-listados.b3.com.br/"
     }
   ],
@@ -21,7 +21,7 @@
     "ABEV": {
       "import": {
         "root": "ABEV",
-        "imported_at": "2026-12-01T18:04:19.033806+00:00",
+        "imported_at": "2026-12-02T23:21:07.357542+00:00",
         "status": "OK",
         "message": "19 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 16097176960,
@@ -246,7 +246,7 @@
     "BBSE": {
       "import": {
         "root": "BBSE",
-        "imported_at": "2026-12-01T18:04:40.932615+00:00",
+        "imported_at": "2026-12-02T23:21:35.549831+00:00",
         "status": "OK",
         "message": "21 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 1939345359,
@@ -493,7 +493,7 @@
     "CXSE": {
       "import": {
         "root": "CXSE",
-        "imported_at": "2026-12-01T18:05:14.926580+00:00",
+        "imported_at": "2026-12-02T23:22:20.706331+00:00",
         "status": "OK",
         "message": "26 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 2999992485,
@@ -795,7 +795,7 @@
     "ITSA": {
       "import": {
         "root": "ITSA",
-        "imported_at": "2026-12-01T18:05:53.548998+00:00",
+        "imported_at": "2026-12-02T23:23:10.832362+00:00",
         "status": "OK",
         "message": "77 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 11299917853,
@@ -1658,7 +1658,7 @@
     "MDNE": {
       "import": {
         "root": "MDNE",
-        "imported_at": "2026-12-01T18:06:09.195223+00:00",
+        "imported_at": "2026-12-02T23:23:33.032579+00:00",
         "status": "ERRO",
         "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
         "total_shares": 681814870,
@@ -1740,7 +1740,7 @@
     "PETR": {
       "import": {
         "root": "PETR",
-        "imported_at": "2026-12-01T18:06:33.560265+00:00",
+        "imported_at": "2026-12-02T23:24:06.092782+00:00",
         "status": "OK",
         "message": "91 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 12953836930,
@@ -2636,7 +2636,7 @@
     "VALE": {
       "import": {
         "root": "VALE",
-        "imported_at": "2026-12-01T18:07:17.080217+00:00",
+        "imported_at": "2026-12-02T23:25:10.195578+00:00",
         "status": "OK",
         "message": "28 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": null,
