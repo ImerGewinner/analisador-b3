@@ -1,7 +1,7 @@
 {
   "status": "PARCIAL",
-  "updatedAt": "2026-12-10T15:57:47.874292+00:00",
-  "quoteDate": "2026-12-09",
+  "updatedAt": "2026-12-11T17:04:56.068788+00:00",
+  "quoteDate": "2026-12-10",
   "fundamentalsDate": "2026-09-30",
   "companies": 311,
   "initialEligible": 181,
@@ -15,9 +15,9 @@
   "ifdataInstitutionsMapped": 17,
   "ifdataMetricsMapped": 17,
   "ifdataPending": 6,
-  "ifdataUpdatedAt": "2026-12-10T15:58:41.434669+00:00",
-  "dividendsUpdatedAt": "2026-12-10T16:06:50.635151+00:00",
-  "dividendsReferenceDate": "2026-12-09",
+  "ifdataUpdatedAt": "2026-12-11T17:05:36.309112+00:00",
+  "dividendsUpdatedAt": "2026-12-11T17:08:56.340878+00:00",
+  "dividendsReferenceDate": "2026-12-10",
   "dividendImportsOk": 310,
   "dividendImportsError": 1,
   "bazinEnabled": 7,
@@ -30,16 +30,16 @@
       "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')"
     }
   ],
-  "advancedUpdatedAt": "2026-12-10T16:06:56.958661+00:00",
+  "advancedUpdatedAt": "2026-12-11T17:09:02.475491+00:00",
   "selic": 0.1375,
-  "selicReferenceDate": "2026-12-10",
+  "selicReferenceDate": "2026-12-11",
   "dcfEnabled": 1,
   "dcfMarginGe10": 1,
   "dividendConsistent5y": 123,
   "dcfInvalidatedForMissingYears": 0,
-  "dcfGovernanceUpdatedAt": "2026-12-10T16:06:57.091309+00:00",
+  "dcfGovernanceUpdatedAt": "2026-12-11T17:09:02.622925+00:00",
   "dividendHistoryComplete": 308,
-  "dividendConsistencyUpdatedAt": "2026-12-10T16:06:57.212326+00:00",
+  "dividendConsistencyUpdatedAt": "2026-12-11T17:09:02.752243+00:00",
   "pendingFundamentals": 13,
   "contractVersion": "strict-quality-v1"
 }
