@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-12T16:10:30.578293+00:00",
+  "generatedAt": "2026-12-15T20:58:05.292350+00:00",
   "summary": {
     "imports": 311,
     "ok": 310,
     "pending": 0,
     "errors": 1,
-    "events": 5535,
-    "eligible_events": 5430
+    "events": 5542,
+    "eligible_events": 5437
   },
   "failures": [
     {
       "root": "MDNE",
       "status": "ERRO",
       "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
-      "imported_at": "2026-12-12T16:07:53.087386+00:00",
+      "imported_at": "2026-12-15T20:56:05.716096+00:00",
       "source_url": "https://sistemaswebb3-listados.b3.com.br/"
     }
   ],
@@ -21,7 +21,7 @@
     "ABEV": {
       "import": {
         "root": "ABEV",
-        "imported_at": "2026-12-12T16:06:05.645434+00:00",
+        "imported_at": "2026-12-15T20:53:25.384080+00:00",
         "status": "OK",
         "message": "19 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 16097176960,
@@ -49,7 +49,7 @@
           "label": "JRS CAP PROPRIO",
           "approved_on": "2026-07-29",
           "last_date_prior": "2026-09-21",
-          "payment_date": "2026-12-31",
+          "payment_date": "2026-12-30",
           "rate": 0.0713,
           "eligible_dpa": 1,
           "remarks": ""
@@ -71,7 +71,7 @@
           "label": "JRS CAP PROPRIO",
           "approved_on": "2026-05-04",
           "last_date_prior": "2026-06-22",
-          "payment_date": "2026-12-31",
+          "payment_date": "2026-12-30",
           "rate": 0.0449,
           "eligible_dpa": 1,
           "remarks": ""
@@ -246,7 +246,7 @@
     "BBSE": {
       "import": {
         "root": "BBSE",
-        "imported_at": "2026-12-12T16:06:26.548664+00:00",
+        "imported_at": "2026-12-15T20:54:01.101949+00:00",
         "status": "OK",
         "message": "21 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 1939345359,
@@ -493,7 +493,7 @@
     "CXSE": {
       "import": {
         "root": "CXSE",
-        "imported_at": "2026-12-12T16:06:58.296359+00:00",
+        "imported_at": "2026-12-15T20:54:46.188596+00:00",
         "status": "OK",
         "message": "26 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 2999992485,
@@ -795,7 +795,7 @@
     "ITSA": {
       "import": {
         "root": "ITSA",
-        "imported_at": "2026-12-12T16:07:39.053332+00:00",
+        "imported_at": "2026-12-15T20:55:46.371846+00:00",
         "status": "OK",
         "message": "73 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 11299917853,
@@ -1614,7 +1614,7 @@
     "MDNE": {
       "import": {
         "root": "MDNE",
-        "imported_at": "2026-12-12T16:07:53.087386+00:00",
+        "imported_at": "2026-12-15T20:56:05.716096+00:00",
         "status": "ERRO",
         "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
         "total_shares": 681814870,
@@ -1696,7 +1696,7 @@
     "PETR": {
       "import": {
         "root": "PETR",
-        "imported_at": "2026-12-12T16:08:39.077778+00:00",
+        "imported_at": "2026-12-15T20:56:37.206636+00:00",
         "status": "OK",
         "message": "93 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 12953836930,
@@ -2592,7 +2592,7 @@
     "VALE": {
       "import": {
         "root": "VALE",
-        "imported_at": "2026-12-12T16:09:35.489893+00:00",
+        "imported_at": "2026-12-15T20:57:36.266131+00:00",
         "status": "OK",
         "message": "25 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": null,
