@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:55:07.288947+00:00",
+  "generatedAt": "2026-12-25T08:06:53.996602+00:00",
   "timezone": "America/Manaus",
   "count": 311,
   "initialEligible": 178,
@@ -11,7 +11,7 @@
   "latestQuoteDate": "2026-12-23",
   "latestFundamentalsDate": "2026-09-30",
   "lastRun": {
-    "run_at": "2026-12-24T07:55:07.279787+00:00",
+    "run_at": "2026-12-25T08:06:53.987270+00:00",
     "status": "PARCIAL",
     "message": "Proventos: 310 OK, 0 pendentes, 1 erros; Bazin 11."
   },
@@ -61048,7 +61048,7 @@
   "bazinMarginGe10": 2,
   "dividendImportsOk": 310,
   "dividendImportsError": 1,
-  "dividendsUpdatedAt": "2026-12-24T07:55:07.310306+00:00",
+  "dividendsUpdatedAt": "2026-12-25T08:06:54.018196+00:00",
   "dividendsReferenceDate": "2026-12-23",
   "dividendImportsPending": 0,
   "failedDividendRoots": [
@@ -61061,15 +61061,15 @@
   "macro": {
     "selic": "13,75%",
     "selicRaw": 0.1375,
-    "referenceDate": "2026-12-24",
+    "referenceDate": "2026-12-25",
     "source": "Banco Central do Brasil — SGS série 432 (Meta Selic)"
   },
   "dcfEnabled": 3,
   "dcfMarginGe10": 1,
   "dividendConsistent5y": 123,
-  "advancedUpdatedAt": "2026-12-24T07:55:13.715394+00:00",
-  "dcfGovernanceUpdatedAt": "2026-12-24T07:55:13.871982+00:00",
+  "advancedUpdatedAt": "2026-12-25T08:07:00.295703+00:00",
+  "dcfGovernanceUpdatedAt": "2026-12-25T08:07:00.446489+00:00",
   "dividendHistoryComplete": 308,
-  "dividendConsistencyUpdatedAt": "2026-12-24T07:55:14.001065+00:00",
+  "dividendConsistencyUpdatedAt": "2026-12-25T08:07:00.568812+00:00",
   "contractVersion": "strict-quality-v1"
 }
