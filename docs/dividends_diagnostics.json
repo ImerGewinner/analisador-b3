@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T08:38:59.775537+00:00",
+  "generatedAt": "2026-12-31T08:39:50.019157+00:00",
   "summary": {
     "imports": 311,
     "ok": 310,
     "pending": 0,
     "errors": 1,
-    "events": 5451,
-    "eligible_events": 5346
+    "events": 5506,
+    "eligible_events": 5401
   },
   "failures": [
     {
       "root": "MDNE",
       "status": "ERRO",
       "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
-      "imported_at": "2026-12-30T08:37:12.203756+00:00",
+      "imported_at": "2026-12-31T08:38:19.296336+00:00",
       "source_url": "https://sistemaswebb3-listados.b3.com.br/"
     }
   ],
@@ -21,17 +21,28 @@
     "ABEV": {
       "import": {
         "root": "ABEV",
-        "imported_at": "2026-12-30T08:34:38.417960+00:00",
+        "imported_at": "2026-12-31T08:36:29.723921+00:00",
         "status": "OK",
-        "message": "19 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
+        "message": "21 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 16097176960,
         "common_shares": null,
         "preferred_shares": null,
         "source_url": "https://sistemaswebb3-listados.b3.com.br/"
       },
-      "eventCount": 19,
-      "eligibleEventCount": 19,
+      "eventCount": 21,
+      "eligibleEventCount": 21,
       "events": [
+        {
+          "root": "ABEV",
+          "ticker": "ABEV3",
+          "label": "DIVIDENDO",
+          "approved_on": "2026-12-10",
+          "last_date_prior": "2026-12-17",
+          "payment_date": "",
+          "rate": 0.1881,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
+        },
         {
           "root": "ABEV",
           "ticker": "ABEV3",
@@ -42,6 +53,17 @@
           "rate": 0.1881,
           "eligible_dpa": 1,
           "remarks": ""
+        },
+        {
+          "root": "ABEV",
+          "ticker": "ABEV3",
+          "label": "JRS CAP PROPRIO",
+          "approved_on": "2026-12-10",
+          "last_date_prior": "2026-12-17",
+          "payment_date": "",
+          "rate": 0.227,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
         },
         {
           "root": "ABEV",
@@ -246,7 +268,7 @@
     "BBSE": {
       "import": {
         "root": "BBSE",
-        "imported_at": "2026-12-30T08:35:06.695004+00:00",
+        "imported_at": "2026-12-31T08:36:50.884245+00:00",
         "status": "OK",
         "message": "21 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 1939345359,
@@ -493,7 +515,7 @@
     "CXSE": {
       "import": {
         "root": "CXSE",
-        "imported_at": "2026-12-30T08:35:48.843586+00:00",
+        "imported_at": "2026-12-31T08:37:24.542298+00:00",
         "status": "OK",
         "message": "26 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 2999992485,
@@ -795,7 +817,7 @@
     "ITSA": {
       "import": {
         "root": "ITSA",
-        "imported_at": "2026-12-30T08:36:53.427358+00:00",
+        "imported_at": "2026-12-31T08:38:03.666290+00:00",
         "status": "OK",
         "message": "73 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 11299917853,
@@ -1614,7 +1636,7 @@
     "MDNE": {
       "import": {
         "root": "MDNE",
-        "imported_at": "2026-12-30T08:37:12.203756+00:00",
+        "imported_at": "2026-12-31T08:38:19.296336+00:00",
         "status": "ERRO",
         "message": "IntegrityError('UNIQUE constraint failed: cash_dividends.event_id')",
         "total_shares": 681814870,
@@ -1696,16 +1718,16 @@
     "PETR": {
       "import": {
         "root": "PETR",
-        "imported_at": "2026-12-30T08:37:42.121617+00:00",
+        "imported_at": "2026-12-31T08:38:42.491125+00:00",
         "status": "OK",
-        "message": "93 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
+        "message": "97 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": 12953836930,
         "common_shares": null,
         "preferred_shares": null,
         "source_url": "https://sistemaswebb3-listados.b3.com.br/"
       },
-      "eventCount": 93,
-      "eligibleEventCount": 76,
+      "eventCount": 97,
+      "eligibleEventCount": 80,
       "events": [
         {
           "root": "PETR",
@@ -1713,10 +1735,43 @@
           "label": "DIVIDENDO",
           "approved_on": "2026-12-02",
           "last_date_prior": "2026-12-21",
+          "payment_date": "",
+          "rate": 0.3619396,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
+        },
+        {
+          "root": "PETR",
+          "ticker": "PETR3",
+          "label": "DIVIDENDO",
+          "approved_on": "2026-12-02",
+          "last_date_prior": "2026-12-21",
           "payment_date": "2027-03-22",
           "rate": 0.3619396,
           "eligible_dpa": 1,
           "remarks": ""
+        },
+        {
+          "root": "PETR",
+          "ticker": "PETR3",
+          "label": "JRS CAP PROPRIO",
+          "approved_on": "2026-12-02",
+          "last_date_prior": "2026-12-21",
+          "payment_date": "",
+          "rate": 0.59366387,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
+        },
+        {
+          "root": "PETR",
+          "ticker": "PETR3",
+          "label": "JRS CAP PROPRIO",
+          "approved_on": "2026-12-02",
+          "last_date_prior": "2026-12-21",
+          "payment_date": "",
+          "rate": 0.23172427,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
         },
         {
           "root": "PETR",
@@ -1772,6 +1827,17 @@
           "rate": 0.59366387,
           "eligible_dpa": 1,
           "remarks": ""
+        },
+        {
+          "root": "PETR",
+          "ticker": "PETR3",
+          "label": "DIVIDENDO",
+          "approved_on": "2026-11-23",
+          "last_date_prior": "2026-12-07",
+          "payment_date": "",
+          "rate": 1.21035949,
+          "eligible_dpa": 1,
+          "remarks": "Fonte B3 GetListedCashDividends"
         },
         {
           "root": "PETR",
@@ -2542,57 +2608,13 @@
           "rate": 0.06445329,
           "eligible_dpa": 0,
           "remarks": "Fonte B3 GetListedCashDividends"
-        },
-        {
-          "root": "PETR",
-          "ticker": "PETR3",
-          "label": "DIVIDENDO",
-          "approved_on": "2022-11-03",
-          "last_date_prior": "2022-11-21",
-          "payment_date": "",
-          "rate": 1.155823,
-          "eligible_dpa": 1,
-          "remarks": "Fonte B3 GetListedCashDividends"
-        },
-        {
-          "root": "PETR",
-          "ticker": "PETR3",
-          "label": "DIVIDENDO",
-          "approved_on": "2022-11-03",
-          "last_date_prior": "2022-11-21",
-          "payment_date": "",
-          "rate": 1.600192,
-          "eligible_dpa": 1,
-          "remarks": "Fonte B3 GetListedCashDividends"
-        },
-        {
-          "root": "PETR",
-          "ticker": "PETR3",
-          "label": "JRS CAP PROPRIO",
-          "approved_on": "2022-11-03",
-          "last_date_prior": "2022-11-21",
-          "payment_date": "",
-          "rate": 0.518627,
-          "eligible_dpa": 1,
-          "remarks": "Fonte B3 GetListedCashDividends"
-        },
-        {
-          "root": "PETR",
-          "ticker": "PETR3",
-          "label": "JRS CAP PROPRIO",
-          "approved_on": "2022-11-03",
-          "last_date_prior": "2022-11-21",
-          "payment_date": "",
-          "rate": 0.074258,
-          "eligible_dpa": 1,
-          "remarks": "Fonte B3 GetListedCashDividends"
         }
       ]
     },
     "VALE": {
       "import": {
         "root": "VALE",
-        "imported_at": "2026-12-30T08:38:37.260726+00:00",
+        "imported_at": "2026-12-31T08:39:28.531822+00:00",
         "status": "OK",
         "message": "25 evento(s); status=VALIDADO; fonte=GetListedCashDividends-5Y+GetListedSupplementCompany-12M",
         "total_shares": null,
